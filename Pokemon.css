@@ -1,0 +1,20 @@
+body {
+    background-image: url('background\ image.jpg'); /* put your image name here */
+    background-size: cover;                 /* makes it fill the whole page */
+    background-repeat: no-repeat;           /* stops tiling */
+    background-attachment: fixed;           /* keeps image still when scrolling */
+    background-position: center;            /* centers the image */
+}
+
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+h5{
+    font-family:cursive;
+}
